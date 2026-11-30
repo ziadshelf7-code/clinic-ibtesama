@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيادة ابتسامة لطب الأسنان | ابتسامتك تبدأ من هنا</title>
+<meta name="description" content="عيادة ابتسامة لطب وتجميل الأسنان - حجز أونلاين، تقويم، تبييض، زراعة أسنان بأحدث الأجهزة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f9fb; --ink:#0f2b3a; --muted:#5b7280;
+  --brand:#0e8a9d; --brand-dark:#0a6b7a; --accent:#25c4a8;
+  --card:#ffffff; --line:#dcebf0; --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.container{width:min(1120px,92%);margin-inline:auto}
+
+/* ===== Header ===== */
+header{position:fixed;inset-inline:0;top:0;z-index:50;background:rgba(244,249,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:900;font-size:1.45rem;color:var(--brand)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink);font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--brand)}
+.nav-cta{background:var(--brand);color:#fff!important;padding:.45rem 1.3rem;border-radius:999px;font-weight:700!important}
+.nav-cta:hover{background:var(--brand-dark)}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+
+/* ===== Hero ===== */
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:72px;background:
+  radial-gradient(900px 480px at 88% 8%,rgba(37,196,168,.14),transparent 60%),
+  radial-gradient(760px 480px at 8% 92%,rgba(14,138,157,.10),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero .pill{display:inline-block;background:rgba(37,196,168,.14);color:var(--brand-dark);font-weight:700;font-size:.85rem;padding:.25rem 1rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,4.8vw,3.2rem);font-weight:900;line-height:1.4}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--muted);font-size:1.1rem;margin:1.1rem 0 2rem;max-width:48ch}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.8rem 2rem;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(14,138,157,.26)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-dark)}
+.btn-ghost{border:2px solid var(--line);color:var(--ink);background:var(--card)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;box-shadow:0 24px 50px rgba(15,43,58,.10)}
+.hero-card .smile{font-size:3.4rem;text-align:center;margin-bottom:.8rem}
+.hero-card h3{text-align:center;font-weight:800;margin-bottom:1.2rem}
+.mini-row{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.mini-row:last-child{border:0}
+.mini-row b{color:var(--brand)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;margin-inline-end:.4rem}
+
+/* ===== Sections ===== */
+section{padding:5rem 0}
+.sec-head{text-align:center;max-width:600px;margin:0 auto 3rem}
+.sec-head .kicker{color:var(--accent);font-weight:700}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:900}
+.sec-head p{color:var(--muted)}
+
+/* ===== Services ===== */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;transition:transform .25s,box-shadow .25s}
+.service:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,43,58,.10)}
+.service .icon{width:56px;height:56px;border-radius:16px;background:rgba(14,138,157,.10);display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin-bottom:1rem}
+.service h3{font-size:1.12rem;font-weight:800;margin-bottom:.4rem}
+.service p{color:var(--muted);font-size:.93rem}
+.service .price{margin-top:.9rem;font-weight:800;color:var(--brand)}
+
+/* ===== Why us ===== */
+.why{background:var(--card);border-block:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+.why-item{text-align:center;padding:1.4rem}
+.why-item .num{width:52px;height:52px;margin:0 auto .9rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+.why-item h3{font-size:1.05rem;font-weight:800;margin-bottom:.3rem}
+.why-item p{color:var(--muted);font-size:.9rem}
+
+/* ===== Doctors ===== */
+.doctors-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;text-align:center}
+.doc .avatar{width:86px;height:86px;border-radius:50%;margin:0 auto 1rem;background:linear-gradient(135deg,var(--brand),var(--accent));display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.doc h3{font-size:1.08rem;font-weight:800}
+.doc .role{color:var(--brand);font-weight:700;font-size:.88rem;margin:.15rem 0 .5rem}
+.doc p{color:var(--muted);font-size:.88rem}
+
+/* ===== Booking ===== */
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:start}
+.book-side h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:900;margin-bottom:1rem}
+.book-side p{color:var(--muted)}
+.hours{margin-top:1.6rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.hours .mini-row span:first-child{font-weight:700}
+form.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;display:grid;gap:1rem}
+.field{display:grid;gap:.35rem}
+.field label{font-weight:700;font-size:.9rem}
+.field input,.field select,.field textarea{font:inherit;padding:.75rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+button.submit{font:inherit;font-weight:800;border:0;cursor:pointer;background:var(--brand);color:#fff;padding:.9rem;border-radius:12px;transition:background .2s}
+button.submit:hover{background:var(--brand-dark)}
+.form-note{font-size:.85rem;color:var(--muted);text-align:center}
+.form-success{display:none;text-align:center;padding:2rem 1rem}
+.form-success .big{font-size:3rem}
+.form-success h3{font-weight:900;margin:.6rem 0 .3rem}
+.form-success p{color:var(--muted)}
+.err{border-color:#d64545!important}
+
+/* ===== Footer ===== */
+footer{background:var(--ink);color:#e4f0f4;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer .logo{color:#fff}
+footer .logo span{color:var(--accent)}
+footer a{color:#e4f0f4;text-decoration:none}
+footer a:hover{color:var(--accent)}
+.foot-links{display:flex;gap:1.4rem;list-style:none;flex-wrap:wrap}
+.copy{text-align:center;margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(228,240,244,.15);font-size:.85rem;color:#8fa9b3}
+
+@media (max-width:860px){
+  .hero-grid,.book-grid{grid-template-columns:1fr}
+  .nav-links{position:fixed;inset-inline:0;top:72px;background:var(--card);flex-direction:column;padding:1.2rem 5%;gap:1rem;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .3s}
+  .nav-links.open{transform:translateY(0)}
+  .burger{display:block}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">ابتسامة<span>+</span></div>
+    <button class="burger" id="burger" aria-label="القائمة">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">خدماتنا</a></li>
+      <li><a href="#why">ليه إحنا</a></li>
+      <li><a href="#doctors">أطباؤنا</a></li>
+      <li><a href="#book" class="nav-cta">احجز كشفك</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="pill">🦷 حجز أونلاين خلال دقيقة</div>
+      <h1>ابتسامتك تستاهل<br><em>أفضل رعاية</em></h1>
+      <p>عيادة متكاملة لطب وتجميل الأسنان في التجمع الخامس: تقويم، تبييض، زراعة، وعلاج عصب، بأحدث الأجهزة وتعقيم بمعايير عالمية.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary">احجز كشفك الآن</a>
+        <a href="#services" class="btn btn-ghost">تعرّف على خدماتنا</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="smile">😁</div>
+      <h3>الكشف الأول بـ ١٥٠ ج بدلاً من ٣٠٠ ج</h3>
+      <div class="mini-row"><span><span class="dot"></span>أشعة بانوراما مجاناً مع الكشف</span></div>
+      <div class="mini-row"><span><span class="dot"></span>خطة علاج مكتوبة بأسعار واضحة</span></div>
+      <div class="mini-row"><span><span class="dot"></span>قسّط على ٦ شهور بدون فوائد</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">خدماتنا</div>
+      <h2>كل ما تحتاجه أسنانك في مكان واحد</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service"><div class="icon">🦷</div><h3>تقويم الأسنان</h3><p>تقويم معدني وشفاف بمتابعة شهرية، مع خطة علاج واضحة من أول جلسة.</p><div class="price">يبدأ من ١٨٬٠٠٠ ج</div></div>
+      <div class="service"><div class="icon">✨</div><h3>تبييض الأسنان</h3><p>تبييض بالليزر في جلسة واحدة، نتيجة تدوم مع إرشادات عناية بسيطة.</p><div class="price">يبدأ من ٣٬٥٠٠ ج</div></div>
+      <div class="service"><div class="icon">🔩</div><h3>زراعة الأسنان</h3><p>غرسات بجودة ألمانية وضمان، مع تركيبات ثابتة تحاكي الأسنان الطبيعية.</p><div class="price">يبدأ من ١٢٬٠٠٠ ج</div></div>
+      <div class="service"><div class="icon">🩺</div><h3>علاج الجذور</h3><p>علاج عصب بدون ألم بالميكروسكوب، في جلسة أو جلستين على الأكثر.</p><div class="price">يبدأ من ٢٬٠٠٠ ج</div></div>
+      <div class="service"><div class="icon">🧒</div><h3>أسنان الأطفال</h3><p>حشوات ووقاية بأسلوب لطيف يخلي طفلك يحب زيارة طبيب الأسنان.</p><div class="price">يبدأ من ٦٠٠ ج</div></div>
+      <div class="service"><div class="icon">🧼</div><h3>تنظيف وتلميع</h3><p>إزالة الجير والتصبغات وتلميع كامل، ينصح به كل ٦ شهور.</p><div class="price">يبدأ من ٨٠٠ ج</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">ليه تختارنا</div>
+      <h2>راحتك وسلامتك أولويتنا</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="num">١</div><h3>تعقيم بمعايير عالمية</h3><p>أدوات معقمة ومغلفة تفتح أمامك في كل جلسة.</p></div>
+      <div class="why-item"><div class="num">٢</div><h3>أسعار واضحة</h3><p>خطة علاج مكتوبة بالتكلفة الكاملة قبل ما نبدأ.</p></div>
+      <div class="why-item"><div class="num">٣</div><h3>بدون ألم</h3><p>تخدير موضعي حديث وتقنيات علاج لطيفة.</p></div>
+      <div class="why-item"><div class="num">٤</div><h3>متابعة بعد العلاج</h3><p>مكالمة اطمئنان بعد كل إجراء ومواعيد متابعة مجانية.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctors -->
+<section id="doctors">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">فريقنا</div>
+      <h2>في أيد أمينة</h2>
+    </div>
+    <div class="doctors-grid">
+      <div class="doc"><div class="avatar">👨‍⚕️</div><h3>د. محمد الشاذلي</h3><div class="role">استشاري زراعة الأسنان</div><p>١٥ سنة خبرة، زمالة الجمعية الألمانية لزراعة الأسنان.</p></div>
+      <div class="doc"><div class="avatar">👩‍⚕️</div><h3>د. سارة عادل</h3><div class="role">أخصائية التقويم</div><p>ماجستير تقويم الأسنان، جامعة القاهرة، خبرة التقويم الشفاف.</p></div>
+      <div class="doc"><div class="avatar">👨‍⚕️</div><h3>د. أحمد نبيل</h3><div class="role">أخصائي علاج الجذور</div><p>دبلوم علاج الجذور بالميكروسكوب، أكثر من ٤٠٠٠ حالة ناجحة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section id="book" style="background:var(--card);border-top:1px solid var(--line)">
+  <div class="container book-grid">
+    <div class="book-side">
+      <div class="kicker" style="color:var(--accent);font-weight:700">احجز كشفك</div>
+      <h2>موعدك أقرب مما تتخيل</h2>
+      <p>اختار اليوم والخدمة اللي محتاجها وهنتصل بيك لتأكيد الموعد. الكشف الأول بـ ١٥٠ ج لفترة محدودة.</p>
+      <div class="hours">
+        <div class="mini-row"><span>السبت - الخميس</span><b>١٠ ص - ١٠ م</b></div>
+        <div class="mini-row"><span>الجمعة</span><b>٢ م - ١٠ م</b></div>
+        <div class="mini-row"><span>📍 العنوان</span><b>التجمع الخامس، شارع التسعين الشمالي</b></div>
+        <div class="mini-row"><span>📞 للحجز الهاتفي</span><b>0111 000 0000</b></div>
+      </div>
+    </div>
+    <form class="book" id="bookForm" novalidate>
+      <div id="formFields" style="display:grid;gap:1rem">
+        <div class="form-row">
+          <div class="field"><label for="name">الاسم</label><input id="name" type="text" placeholder="اسمك الكامل" required></div>
+          <div class="field"><label for="phone">رقم الموبايل</label><input id="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="service">الخدمة</label>
+            <select id="service">
+              <option>كشف عام</option><option>تقويم الأسنان</option><option>تبييض</option><option>زراعة</option><option>علاج جذور</option><option>أسنان أطفال</option><option>تنظيف وتلميع</option>
+            </select>
+          </div>
+          <div class="field"><label for="date">اليوم المفضل</label><input id="date" type="date" required></div>
+        </div>
+        <div class="field"><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" rows="3" placeholder="أي تفاصيل تحب تخبرنا بها"></textarea></div>
+        <button class="submit" type="submit">تأكيد الحجز</button>
+        <div class="form-note">سنتواصل معك خلال ساعات العمل لتأكيد الموعد.</div>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div class="big">🎉</div>
+        <h3>تم استلام حجزك!</h3>
+        <p>هنتصل بيك قريب لتأكيد الموعد. ابتسامتك في أيد أمينة.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">ابتسامة<span>+</span></div>
+        <p style="color:#8fa9b3;font-size:.9rem;max-width:34ch;margin-top:.5rem">عيادة متكاملة لطب وتجميل الأسنان في التجمع الخامس</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#why">ليه إحنا</a></li>
+        <li><a href="#doctors">أطباؤنا</a></li>
+        <li><a href="#book">احجز كشفك</a></li>
+      </ul>
+    </div>
+    <div class="copy">© ٢٠٢٦ عيادة ابتسامة لطب الأسنان — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+<script>
+const burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
+burger.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+const dateInput=document.getElementById('date');
+dateInput.min=new Date().toISOString().split('T')[0];
+
+document.getElementById('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('name'),phone=document.getElementById('phone');
+  let ok=true;
+  [name,phone,dateInput].forEach(f=>{f.classList.remove('err');if(!f.value.trim()){f.classList.add('err');ok=false}});
+  if(phone.value && !/^01[0-9]{9}$/.test(phone.value.replace(/\s/g,''))){phone.classList.add('err');ok=false}
+  if(!ok)return;
+  document.getElementById('formFields').style.display='none';
+  document.getElementById('formSuccess').style.display='block';
+});
+</script>
+</body>
+</html>
